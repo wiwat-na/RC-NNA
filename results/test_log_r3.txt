@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /mnt/attach/project-files/research
+plugins: anyio-4.15.1
+collecting ... collected 22 items
+
+tests/test_core.py::test_exact_moments_vs_simulation[0-2-5-False] PASSED [  4%]
+tests/test_core.py::test_exact_moments_vs_simulation[1-3-10-False] PASSED [  9%]
+tests/test_core.py::test_exact_moments_vs_simulation[2-6-7-False] PASSED [ 13%]
+tests/test_core.py::test_exact_moments_vs_simulation[3-4-5-True] PASSED  [ 18%]
+tests/test_core.py::test_exact_moments_vs_simulation[4-10-20-False] PASSED [ 22%]
+tests/test_core.py::test_kappa_bounds_and_invariance PASSED              [ 27%]
+tests/test_core.py::test_decomposition_identity_and_merge_theorem PASSED [ 31%]
+tests/test_core.py::test_noise_to_singletons PASSED                      [ 36%]
+tests/test_core.py::test_combined_rule PASSED                            [ 40%]
+tests/test_core.py::test_exact_moments_exhaustive[0-sizes0-2-False] PASSED [ 45%]
+tests/test_core.py::test_exact_moments_exhaustive[1-sizes1-3-True] PASSED [ 50%]
+tests/test_core.py::test_exact_moments_exhaustive[2-sizes2-1-False] PASSED [ 54%]
+tests/test_core.py::test_exact_moments_exhaustive[3-sizes3-4-True] PASSED [ 59%]
+tests/test_core.py::test_rotation_invariance_only_after_preprocessing PASSED [ 63%]
+tests/test_core.py::test_edge_cases_selection PASSED                     [ 68%]
+tests/test_core.py::test_pool_permutation_equivariance_exhaustive_small PASSED [ 72%]
+tests/test_core.py::test_pool_permutation_equivariance_random_large PASSED [ 77%]
+tests/test_core.py::test_pool_edge_cases PASSED                          [ 81%]
+tests/test_core.py::test_pool_one_cluster_plus_noise_is_invalid_everywhere PASSED [ 86%]
+tests/test_core.py::test_pool_equivariance_end_to_end PASSED             [ 90%]
+tests/test_core.py::test_all_invalid_pool_and_empty_scale_set PASSED     [ 95%]
+tests/test_core.py::test_no_successful_reference_makes_candidate_ineligible PASSED [100%]
+
+============================== 22 passed in 3.83s ==============================

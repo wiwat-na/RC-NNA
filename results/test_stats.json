@@ -1,0 +1,221 @@
+{
+ "test": {
+  "set": "test",
+  "friedman_chi2": 121.06698679471786,
+  "friedman_p": 3.786155992234767e-20,
+  "n_units": 35,
+  "mean_ranks": {
+   "NC_combined": 3.429,
+   "silhouette": 5.186,
+   "dbcv": 5.571,
+   "dunn_nn": 5.943,
+   "cvnn": 5.971,
+   "dunn": 6.343,
+   "davies_bouldin": 6.586,
+   "wcnn": 6.729,
+   "dsi": 7.2,
+   "calinski_harabasz": 8.214,
+   "gap_statistic": 8.529,
+   "s_dbw": 10.557,
+   "modularity": 10.743
+  }
+ },
+ "test_null_rejection_rate_by_cfg(alpha .01,.05,.10)": {
+  "gaussian|0": [
+   0.0,
+   1.0,
+   1.0
+  ],
+  "gaussian|1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gaussian|2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gaussian|3": [
+   0.0,
+   0.8571428571428571,
+   0.8571428571428571
+  ],
+  "gaussian|4": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "idmatch|0": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "idmatch|1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "idmatch|2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "idmatch|3": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "idmatch|4": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "uniform|0": [
+   0.0,
+   0.14285714285714285,
+   0.14285714285714285
+  ],
+  "uniform|1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "uniform|2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "uniform|3": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "uniform|4": [
+   0.0,
+   0.14285714285714285,
+   0.2857142857142857
+  ]
+ },
+ "test_null_K1_rate": {
+  "NC_combined": 0.943,
+  "NC_combined_extscales": 0.8,
+  "NC_combined_gaussian": 0.629,
+  "NC_combined_idmatch": 1.0,
+  "NC_combined_noKtest": 0.0,
+  "abl_AH_calibrated": 0.0,
+  "abl_A_raw": 0.0,
+  "abl_edge_ami": 0.0,
+  "abl_gamma_only": 0.0,
+  "abl_kappa_k10": 0.0,
+  "abl_kappa_multiscale": 0.0,
+  "calinski_harabasz": 0.0,
+  "cvnn": 0.0,
+  "davies_bouldin": 0.0,
+  "dbcv": 0.0,
+  "dsi": 0.0,
+  "dunn": 0.0,
+  "dunn_nn": 0.0,
+  "gap_statistic": 0.257,
+  "modularity": 0.0,
+  "s_dbw": 0.0,
+  "schilling_z10": 0.0,
+  "silhouette": 0.0,
+  "wcnn": 0.0
+ },
+ "test_false_K1_on_structured": {
+  "NC_combined": 0.0,
+  "NC_combined_extscales": 0.086,
+  "NC_combined_gaussian": 0.045,
+  "NC_combined_idmatch": 0.012,
+  "NC_combined_noKtest": 0.0,
+  "abl_AH_calibrated": 0.0,
+  "abl_A_raw": 0.0,
+  "abl_edge_ami": 0.0,
+  "abl_gamma_only": 0.0,
+  "abl_kappa_k10": 0.0,
+  "abl_kappa_multiscale": 0.0,
+  "calinski_harabasz": 0.0,
+  "cvnn": 0.0,
+  "davies_bouldin": 0.0,
+  "dbcv": 0.0,
+  "dsi": 0.0,
+  "dunn": 0.0,
+  "dunn_nn": 0.0,
+  "gap_statistic": 0.024,
+  "modularity": 0.0,
+  "s_dbw": 0.0,
+  "schilling_z10": 0.0,
+  "silhouette": 0.0,
+  "wcnn": 0.0
+ },
+ "H2_unequal_kappa_minus_Araw": {
+  "mean": -0.012704889486630667,
+  "ci": [
+   -0.038114668459892,
+   0.0
+  ],
+  "p": 1.0
+ },
+ "test_runtime_sec_mean": {
+  "index": 1.173109598670687,
+  "baselines": 8.663575604132243,
+  "refs": 37.832042461633684,
+  "ah": 1.8240730668817247,
+  "per_ref": 0.4203560273514854
+ },
+ "bench": {
+  "set": "bench",
+  "friedman_chi2": 26.72424557752331,
+  "friedman_p": 0.008465020104486153,
+  "n_units": 49,
+  "mean_ranks": {
+   "NC_combined": 5.714,
+   "gap_statistic": 6.071,
+   "dbcv": 6.276,
+   "silhouette": 6.449,
+   "modularity": 6.643,
+   "dunn_nn": 6.653,
+   "dunn": 6.929,
+   "wcnn": 6.959,
+   "calinski_harabasz": 7.173,
+   "davies_bouldin": 7.755,
+   "s_dbw": 8.02,
+   "cvnn": 8.133,
+   "dsi": 8.224
+  }
+ },
+ "bench_false_K1_on_structured": {
+  "NC_combined": 0.102,
+  "NC_combined_extscales": 0.102,
+  "NC_combined_gaussian": 0.061,
+  "NC_combined_idmatch": 0.265,
+  "NC_combined_noKtest": 0.0,
+  "abl_AH_calibrated": 0.0,
+  "abl_A_raw": 0.0,
+  "abl_edge_ami": 0.0,
+  "abl_gamma_only": 0.0,
+  "abl_kappa_k10": 0.0,
+  "abl_kappa_multiscale": 0.0,
+  "calinski_harabasz": 0.0,
+  "cvnn": 0.0,
+  "davies_bouldin": 0.0,
+  "dbcv": 0.0,
+  "dsi": 0.0,
+  "dunn": 0.0,
+  "dunn_nn": 0.0,
+  "gap_statistic": 0.061,
+  "modularity": 0.0,
+  "s_dbw": 0.0,
+  "schilling_z10": 0.0,
+  "silhouette": 0.0,
+  "wcnn": 0.0
+ },
+ "bench_runtime_sec_mean": {
+  "index": 1.6193675119049695,
+  "baselines": 29.440428587855124,
+  "refs": 47.828461102076936,
+  "ah": 1.7409424976426728,
+  "per_ref": 0.5314273455786327
+ }
+}
