@@ -1,0 +1,16 @@
+,cov,cov,cov_noise,cov_noise
+split,bench,test,bench,test
+score,,,,
+calinski_harabasz,1.0,1.0,1.0,1.0
+cvnn_com,1.0,1.0,1.0,1.0
+cvnn_sep,1.0,1.0,1.0,1.0
+davies_bouldin,1.0,1.0,1.0,1.0
+dbcv,0.939,0.923,1.0,1.0
+dsi,1.0,1.0,1.0,1.0
+dunn,1.0,1.0,1.0,1.0
+dunn_nn,0.54,0.506,0.024,0.046
+kappa_bar,1.0,1.0,,
+modularity,1.0,1.0,1.0,1.0
+s_dbw,1.0,1.0,1.0,1.0
+silhouette,1.0,1.0,1.0,1.0
+wcnn,0.568,0.603,0.092,0.26

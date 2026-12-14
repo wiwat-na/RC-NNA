@@ -1,0 +1,26 @@
+{
+ "frozen_at": "2026-12-11 (after Gate B on dev seeds 0-2, before any test result was computed)",
+ "index": "kappa_s (exact chance-corrected kNN agreement); edge-AMI not adopted (dev: no significant difference at k=10, Wilcoxon p=0.12; kappa has exact moments)",
+ "scales": [
+  5,
+  10,
+  20,
+  40
+ ],
+ "preprocessing": "z-score each feature",
+ "rule": "eligible: kbar >= tau*max kbar; select max Gamma; K=1 if Gamma_selected <= 0 or Monte Carlo p > alpha",
+ "tau": 0.95,
+ "tau_note": "changed from 0.9 on dev (dev regret: 0.8:0.027, 0.9:0.027, 0.95:0.016, 0.99:0.010); 0.95 chosen to avoid the edge of the grid",
+ "alpha": 0.05,
+ "primary_reference": "uniform in PCA-aligned box, R=50",
+ "secondary_references": {
+  "idmatch": "uniform in box of top-m PCs, m=round(intrinsic dim at k=20..40), R=20",
+  "gaussian": "R=20"
+ },
+ "mc_test": "exchangeable pool of R+1 (each member's Gamma uses the other R)",
+ "candidates": "kmeans, ward, average, spectral(kNN k=10), gmm, genie(g=0.3) at K=2..15; dbscan(min_samples=5, eps=q-quantile of 5-NN distance of the SAME dataset, q in .5,.75,.9,.97); hdbscan(mcs 5,10,20,40)",
+ "gate_b_adjustment": "DBSCAN eps rule re-applied on each reference set (v0 used X's absolute eps, which biased Gamma: null FPR 0.27 at R=10)",
+ "noise": "noise points -> singleton clusters; reference partitions with one cluster -> kappa 0",
+ "primary_endpoint": "selection regret (oracle ARI in candidate set - ARI of selected), paired by dataset; null datasets evaluated by K=1 detection",
+ "test_set": "synthetic seeds 3-9 (280 instances, 35 null) + 49 clustering-data-v1 v1.2.0 datasets"
+}

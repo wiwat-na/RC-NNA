@@ -1,0 +1,52 @@
+Clean re-run, Round 3 (2026-12-13 UTC)
+Source: archive/RC-NNA_v1.0.0-rc3.zip extracted to an empty directory; fresh venv (python -m venv) + pip install -r requirements.txt
+Note: the archive's old requirements-lock.txt was a whole-system freeze; it has been replaced by the freeze of this venv.
+
++ cd /tmp/clean_rcnna/RC-NNA_v1.0.0-rc3/research
++ P=/tmp/cleanenv/bin/python
++ date -u
+Sun Dec 13 03:21:36 UTC 2026
++ /tmp/cleanenv/bin/python --version
+Python 3.13.18
++ /tmp/cleanenv/bin/python -m pip freeze
+1a14,15
+2a17
+4a20
+5a22,26
+7a29
+9c31,36
+< iniconfig==2.3.1
+---
+10a38,39
+11a41,49
+12a51,54
+15c57,61
+< packaging==26.4
+---
+17,18c63,72
+< pillow==13.0.0
+< pluggy==1.7.0
+---
+20c74,78
+< pyparsing==3.3.3
+---
+22c80,86
+< python-dateutil==4.0.0
+---
+23a88,91
+25a94,99
+27c101,111
+< tzdata==2026.6
+---
++ /tmp/cleanenv/bin/python data/download_benchmark.py
+49 data sets, 98 of 98 files verified
++ /tmp/cleanenv/bin/python -m pytest tests -q
+......................                                                   [100%]
+22 passed in 4.35s
++ ln -s /mnt/project-files/research/results/raw results/raw
++ OMP_NUM_THREADS=1
++ /tmp/cleanenv/bin/python experiments/rerun_check.py 4 0.03 0.005 rerun_check_clean_r3.json 20261213
+[Parallel(n_jobs=4)]: Done 30 out of 30 | elapsed:  5.1min finished
+30 of 30 identical; 0 with differences
++ date -u
+Sun Dec 13 03:27:04 UTC 2026

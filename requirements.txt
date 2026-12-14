@@ -1,0 +1,11 @@
+# Versions used for all reported results (Python 3.13.18). Full freeze: requirements-lock.txt
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.10.0
+pandas==3.0.5
+joblib==1.6.0
+genieclust==1.3.0
+hdbscan==0.8.44
+matplotlib==3.11.2
+pytest==9.1.1
+diptest==0.12.0   # only for experiments/clusterability_baselines.py (Round 3, B01)

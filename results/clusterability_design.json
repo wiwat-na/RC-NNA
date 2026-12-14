@@ -1,0 +1,15 @@
+{
+ "statistics": {
+  "hopkins": "m=60, PCA-aligned bounding box, plain distances, large = clustered",
+  "dip_dist": "Hartigan dip of all pairwise Euclidean distances (diptest package)"
+ },
+ "schemes": {
+  "S1": "same R=50 uniform PCA-box references and seeds as RC-NNA, rank p, alpha=0.05",
+  "S2": "nominal p: diptest table; Hopkins Beta(m,m) upper tail; alpha=0.05",
+  "S3": "matched size: thresholds from independent N(0,I_d) nulls, d in {2,10}, 500 each, seeds 9_000_000 + 1_000*d + rep (references +500_000); RC-NNA run on the same sets"
+ },
+ "data": "calibration.py fitted (5 nulls x 500) and power (36 cells x 30), regenerated from seeds",
+ "hopkins_seed": "default_rng(seed + 900_000) for each data set, reused for its references in order",
+ "frozen_at": "2026-12-13, before any run; RC-NNA unchanged",
+ "amendment": "2026-12-13, after the first null results: Hopkins replaced by Wright (2022) version (power D, axis-aligned bounding box of each data set), seeds + 910_000; first version kept as h0/hR"
+}
