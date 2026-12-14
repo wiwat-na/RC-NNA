@@ -1,0 +1,82 @@
+\newcommand{\covDunnTest}{50\%}
+\newcommand{\covWcnnTest}{61\%}
+\newcommand{\csText}{On common support (Table~\ref{tab:audit}), RC-NNA remained significantly better than 11 of the twelve baselines on synthetic data, but not than DuNN: restricted to the 50\% of valid candidates that DuNN can score, mostly centroid, linkage and spectral partitions, DuNN had regret 0.056 and RC-NNA 0.078 (difference $+0.022$, 95\% CI $[-0.030,+0.075]$, Holm $p=0.63$). On the partitions both can score, the two indices therefore ranked candidates about equally well; the synthetic advantage over DuNN in Table~\ref{tab:main} arises on data sets where a density-based candidate is the best one (Table~\ref{tab:noise} shows that DuNN still did worse when it could score those partitions after noise reassignment). On the benchmark, selection-only RC-NNA was significantly better than 7 of the twelve baselines on common support (5 with the $K=1$ decision), again not including DuNN ($-0.060$, $[-0.185,+0.062]$).}
+\newcommand{\sensText}{Table~\ref{tab:noise} repeats the comparison with every method evaluating the same partition versions. Under protocol A, in which noise points are reassigned for all methods and the oracle is recomputed, RC-NNA had regret 0.027 (synthetic) and 0.321 (benchmark); DuNN, which can now score the density-based partitions, had 0.138 and 0.384 (Holm-adjusted $p$ $<$0.001 and 0.526). RC-NNA was significantly better than 12 of twelve baselines on synthetic data and 1 on the benchmark under protocol A. Under protocol A RC-NNA reported $K=1$ for 9 of the 49 benchmark data sets (protocol S: 5), and without the $K=1$ decision its benchmark regret was 0.250. The primary analysis is unchanged; this is a secondary analysis.}
+\newcommand{\synReg}{0.025}
+\newcommand{\benchReg}{0.311}
+\newcommand{\synARI}{0.974}
+\newcommand{\benchARI}{0.544}
+\newcommand{\synOracle}{0.999}
+\newcommand{\benchOracle}{0.856}
+\newcommand{\synRank}{3.43}
+\newcommand{\synFriedChi}{121.1}
+\newcommand{\synFriedP}{p<10^{-19}}
+\newcommand{\benchRank}{5.71}
+\newcommand{\benchFriedChi}{26.7}
+\newcommand{\benchFriedP}{p=0.008}
+\newcommand{\synMaxHolm}{0.018}
+\newcommand{\synDunn}{0.139}
+\newcommand{\benchDunn}{0.372}
+\newcommand{\benchDunnDiff}{$-0.061$, 95\% CI $[-0.171,+0.055]$}
+\newcommand{\synDbcv}{0.168}
+\newcommand{\benchDbcv}{0.385}
+\newcommand{\benchDbcvDiff}{$-0.074$, 95\% CI $[-0.183,+0.035]$}
+\newcommand{\benchSigList}{CVNN, Davies--Bouldin and S\_Dbw}
+\newcommand{\nullKone}{33}
+\newcommand{\nullRej}{2}
+\newcommand{\nullRejPct}{5.7\%, Wilson 95\% CI 1.6--18.6\%}
+\newcommand{\nullRejWhich}{1 uniform 2-D and 1 Student-$t_3$ 2-D data sets}
+\newcommand{\nullIdRej}{0}
+\newcommand{\nullGaussRej}{13}
+\newcommand{\nullGaussWhich}{7 uniform 2-D, 6 anisotropic Gaussian 10-D}
+\newcommand{\nullGapKone}{9}
+\newcommand{\benchKone}{5}
+\newcommand{\benchKoneList}{engytime, graves/dense, sipu/spiral, uci/sonar and wut/twosplashes}
+\newcommand{\benchKoneId}{13}
+\newcommand{\synKone}{0}
+\newcommand{\benchNoK}{0.261}
+\newcommand{\synNoK}{0.025}
+\newcommand{\benchGam}{0.252}
+\newcommand{\synGam}{0.082}
+\newcommand{\synKbar}{0.249}
+\newcommand{\synAH}{0.272}
+\newcommand{\benchKbar}{0.409}
+\newcommand{\synAHp}{<0.001}
+\newcommand{\hTwo}{$-0.013$ (95\% CI $[-0.038,+0.000]$)}
+\newcommand{\hThreeSyn}{$-0.224$, $p=0.018$, and $-0.057$, $p=0.152$}
+\newcommand{\hThreeBench}{0.252 vs.\ 0.311, $p=0.84$}
+\newcommand{\hThreeSupported}{was only partly supported on synthetic data}
+\newcommand{\synMoons}{0.028}
+\newcommand{\calNtotal}{3{,}000}
+\newcommand{\calKnownRange}{3.0--5.0\%}
+\newcommand{\calFitRange}{0.0--5.2\%}
+\newcommand{\calText}{Table~\ref{tab:calib} reports 2{,}500 fitted-null and 500 known-null data sets. With references drawn from the true distribution (exchangeable pool), rejection rates were 3.0--5.0\% across families, consistent with Theorem~\ref{thm:mc}; the conservativeness reported below for Gaussian and $t_3$ data therefore comes from the misspecified uniform reference, not from the rank test. With the fitted uniform box, rejection rates ranged from 0.0\% to 5.2\%: 4.6\% and 0.8\% for uniform data, where the reference model is correct up to estimation of the box, and 0.0\%, 0.2\% and 5.2\% (Wilson 95\% CI 3.6--7.5\%) for the Gaussian 2-D, Student-$t_3$ and anisotropic Gaussian 10-D families, where it is misspecified; for these three families the figures are empirical rejection rates under a misspecified reference model, not type I error rates of an exact test. No family exceeded $\alpha$ by more than Monte Carlo error. The $p$-values were not uniform (Figure~\ref{fig:power}, right): for Gaussian 2-D and $t_3$ data 97\% and 97\% of $p$-values exceeded 0.75, so the procedure was strongly conservative there, which costs power against structure embedded in such backgrounds. For comparison, the Gap statistic with the same references chose more than one cluster in 41--93\% of these null data sets. The decision should therefore be read as a comparison with the stated reference model, not as an exact test of unimodality.}
+\newcommand{\powerText}{Power depended mainly on the separation of the two Gaussian components: averaged over the other factors, the rejection rate was 8\%, 4\%, 10\% and 89\% at $\delta=1.5$, 2.5, 3.5 and 5 (Figure~\ref{fig:power}, left). A balanced mixture of two Gaussians with equal variance and no background noise is bimodal for $\delta>2$, yet at $\delta=3.5$ power was at most 30\% in every cell. This is the same conservativeness seen on Gaussian null data, and it matches the $K=1$ report on engytime, two overlapping Gaussians. At $\delta=5$ power was 53--100\%, lowest for $d=10$, weights 0.2/0.8 and 10\% background noise. Dimension, imbalance and background noise mattered less than separation (power 28\% vs.\ 27\% for $d=2$ vs.\ 10; 30\% vs.\ 25\% for balanced vs.\ 20/80 weights). For moons and circles power was 80--100\%. The Gap statistic reported structure in 75\% of the mixture data sets, but because it did so on 41--93\% of the null data sets its rate is not a usable measure of power. The full table is in the supplementary material. RC-NNA should therefore be expected to miss weakly separated Gaussian clusters; its $K=1$ decision is useful mainly to avoid reporting structure that the same algorithms also find in reference data.}
+\newcommand{\moonReps}{20}
+\newcommand{\moonRefA}{0.060}
+\newcommand{\moonRefB}{0.030}
+\newcommand{\moonRefC}{0.015}
+\newcommand{\moonMonoA}{16 of 20}
+\newcommand{\moonDrefNeg}{0}
+\newcommand{\moonDrefTot}{180}
+\newcommand{\moonDrefPosText}{in all 180}
+\newcommand{\scTot}{600}
+\newcommand{\scPass}{219}
+\newcommand{\scCross}{0}
+\newcommand{\scDrefPos}{219}
+\newcommand{\scGapPos}{219}
+\newcommand{\scStarGenie}{100\%}
+\newcommand{\scStarSpectral}{80\%}
+\newcommand{\scStarAverage}{2\%}
+\newcommand{\scScaledGenie}{0.09 (0.02), 0.12 (0.03), 0.12 (0.03), 0.12 (0.02)}
+\newcommand{\scScaledSpectral}{0.14 (0.03), 0.13 (0.02), 0.13 (0.01), 0.14 (0.02)}
+\newcommand{\scRefKmeans}{44\%}
+\newcommand{\scRefWard}{59\%}
+\newcommand{\moonDrefScaled}{0.16, 0.17, 0.17}
+\newcommand{\scalText}{Table~\ref{tab:scal} reports measured times; they are empirical and depend on the implementation and hardware (Intel(R) Xeon(R) Processor, one thread, Linux container, 15 GB RAM). The total cost is $(R+1)$ times the cost of running the candidate grid once, plus $(R+1)$ constructions of the $k$NN graph at the largest scale in $S$ (the smaller scales are nested in it) and $O(|S|\,nk)$ scoring per candidate and member; the grid dominates in our measurements. The largest configuration measured ($n=3000$, $d=50$) needed about 10 minutes for $R=50$ on one core; the $R$ reference runs are independent and parallelise trivially. The baselines need one grid plus their own scoring (8.7 s for all twelve at $n=600$). Peak memory was 250 MB; hierarchical linkage needs memory and time at least quadratic in $n$ ($O(n^2)$ for the linkage methods used here), so the grid as used here suits data sets of moderate size.}
+\newcommand{\kOnePnear}{3}
+\newcommand{\kOnePgate}{4}
+\newcommand{\clMatchedN}{500}
+\newcommand{\clHopNomG}{100\%}
+\newcommand{\clDipMcT}{34\%}
+\newcommand{\clHopMcT}{77\%}

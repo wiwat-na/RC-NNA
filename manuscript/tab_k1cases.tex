@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Benchmark data sets on which \rcnna{} reported $K=1$ (uniform reference, $R=50$, $\alpha=0.05$). $T_0$: selected gap on the observed data; $p$: Monte Carlo p-value; gate: the condition that produced $K=1$; candidate and ARI: the partition \rcnna{} selects when the $K=1$ decision is dropped; oracle: best ARI in the candidate grid. With $R=50$ the smallest attainable p-value above $\alpha$ is $3/51=0.059$.}
+\label{tab:k1cases}
+\begin{tabular}{lrrrrllrr}
+\toprule
+Data set & $n$ & $K^\ast$ & $T_0$ & $p$ & Gate & Candidate without gate & ARI & Oracle ARI \\
+\midrule
+fcps-engytime & 1500 & 2 & 0.024 & 0.078 & $p>\alpha$ & genie, $K=2$ & 0.866 & 0.891 \\
+graves-dense & 200 & 2 & 0.137 & 0.059 & $p>\alpha$ & genie, $K=2$ & 0.960 & 1.000 \\
+sipu-spiral & 312 & 3 & -0.001 & 1.000 & $T_0\le0$ & kmeans, $K=2$ & -0.003 & 1.000 \\
+uci-sonar & 208 & 2 & 0.124 & 0.078 & $p>\alpha$ & spectral, $K=2$ & -0.005 & 0.069 \\
+wut-twosplashes & 400 & 2 & 0.030 & 0.216 & $p>\alpha$ & ward, $K=5$ & 0.641 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

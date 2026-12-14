@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Baseline audit and pairwise common-support comparison. Coverage: fraction of the valid candidates of a data set (at least two non-noise clusters) to which the baseline assigns a finite score under the primary protocol (noise as singletons), averaged over the 245 structured synthetic or 49 benchmark data sets; ``dens.'' restricts this to the 8 density-based candidates. Common support: for each data set and baseline, only the valid candidates that both the baseline and RC-NNA can score (as a fraction of the valid candidates this equals the coverage, because RC-NNA scores every valid candidate); the oracle is recomputed on this set, and RC-NNA uses the combined rule without the $K=1$ decision (selection only) on the same set. No support was empty. For the Gap statistic the score is the gap of each candidate and the selection is its maximum (no $K=1$ rule). Regret is averaged over 35 synthetic configurations or 49 benchmark data sets; Holm-adjusted two-sided Wilcoxon $p$ over the twelve baselines (the family fixed in the analysis script before the results were computed). Results with the $K=1$ decision are in the supplementary file \texttt{common\_support\_summary.csv}.}
+\label{tab:audit}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lccccccccc}
+\toprule
+& \multicolumn{3}{c}{Coverage (primary)} & \multicolumn{3}{c}{Common support, synthetic} & \multicolumn{3}{c}{Common support, benchmark} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Baseline & Syn. & Syn. dens. & Bench. & Baseline & RC-NNA & Holm $p$ & Baseline & RC-NNA & Holm $p$ \\
+\midrule
+DuNN & 0.50 & 0.05 & 0.54 & 0.056 & 0.078 & 0.629 & 0.312 & 0.252 & 0.297 \\
+WCNN & 0.61 & 0.30 & 0.57 & 0.252 & 0.036 & 0.026 & 0.403 & 0.229 & 0.010 \\
+DBCV & 0.93 & 1.00 & 0.94 & 0.168 & 0.023 & $<$0.001 & 0.385 & 0.261 & 0.222 \\
+Silhouette & 1.00 & 1.00 & 1.00 & 0.277 & 0.025 & $<$0.001 & 0.397 & 0.261 & 0.193 \\
+Dunn & 1.00 & 1.00 & 1.00 & 0.207 & 0.025 & 0.002 & 0.378 & 0.261 & 0.297 \\
+Davies--Bouldin & 1.00 & 1.00 & 1.00 & 0.326 & 0.025 & $<$0.001 & 0.502 & 0.261 & 0.003 \\
+Calinski--Harabasz & 1.00 & 1.00 & 1.00 & 0.423 & 0.025 & $<$0.001 & 0.462 & 0.261 & 0.042 \\
+DSI & 1.00 & 1.00 & 1.00 & 0.352 & 0.025 & $<$0.001 & 0.508 & 0.261 & 0.004 \\
+S\_Dbw & 1.00 & 1.00 & 1.00 & 0.545 & 0.025 & $<$0.001 & 0.540 & 0.261 & $<$0.001 \\
+kNN modularity & 1.00 & 1.00 & 1.00 & 0.639 & 0.025 & $<$0.001 & 0.482 & 0.261 & 0.042 \\
+CVNN & 1.00 & 1.00 & 1.00 & 0.302 & 0.025 & $<$0.001 & 0.495 & 0.261 & $<$0.001 \\
+Gap statistic & 1.00 & 1.00 & 1.00 & 0.367 & 0.025 & $<$0.001 & 0.358 & 0.261 & 0.297 \\
+\bottomrule
+\end{tabular}
+\end{table}

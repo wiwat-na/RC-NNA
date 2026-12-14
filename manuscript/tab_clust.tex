@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\small
+\caption{Clusterability tests on the data of Section~\ref{sec:calib} (secondary analysis; \rcnna{} unchanged). Top: rejection rate (\%) on the five fitted-null families (500 data sets each) and power (\%, Wilson 95\% interval) on the alternatives: two-Gaussian mixtures with separation $\delta\le3.5$ (720 data sets), $\delta=5$ (240), and moons/circles (120). Reference MC: the same 50 uniform PCA-box reference sets as \rcnna{}. Bottom: comparison at a common nominal calibration target of 5\%: each threshold was set on independent $N(0,I_d)$ null sets ($d=2,10$; 500 each) and applied to alternatives of the same $d$ (moons/circles: $d=2$). The first two columns are the rejection rates achieved on those calibration sets; they differ across methods and dimensions because the rank $p$-value of \rcnna{} is discrete, so the power columns are not at exactly matched size. \rcnna{} ($p$ only): the rank $p$-value alone, without the gate $T_0>0$. Top: for the Gaussian and $t_3$ families the uniform reference is misspecified, so the entries are empirical rejection rates, not type I error rates. Hopkins: $m=60$, distances to the power $d$, probes in the axis-aligned bounding box \cite{wright2022}; dip-dist: dip of all pairwise distances \cite{adolfsson2019}.}
+\label{tab:clust}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrlll}
+\toprule
+ & \multicolumn{5}{c}{Rejection on fitted nulls (\%)} & \multicolumn{3}{c}{Power (\%)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-9}
+Method & U2 & U5 & G2 & AG10 & $t_3$ & $\delta\le3.5$ & $\delta=5$ & curves \\
+\midrule
+RC-NNA (frozen, $R=50$) & 4.6 & 0.8 & 0.0 & 5.2 & 0.2 & 7 [5,9] & 89 [85,92] & 91 [84,95] \\
+Hopkins, Beta$(m,m)$ & 4.0 & 13.2 & 100.0 & 100.0 & 100.0 & 100 [99,100] & 100 [98,100] & 100 [97,100] \\
+Hopkins, reference MC & 0.0 & 0.0 & 0.8 & 8.4 & 77.0 & 2 [1,3] & 1 [0,3] & 2 [0,6] \\
+Dip-dist, tabulated & 0.0 & 0.0 & 0.0 & 0.0 & 4.6 & 0 [0,1] & 0 [0,2] & 74 [66,81] \\
+Dip-dist, reference MC & 5.0 & 3.6 & 2.2 & 2.8 & 34.0 & 1 [0,2] & 5 [3,9] & 76 [67,83] \\
+\midrule
+ & \multicolumn{2}{c}{Calib.\ rate $d=2$ / $10$} & & & & & & \\
+RC-NNA ($p$ only) & 4.8 & 1.6 & & & & 17 [14,20] & 81 [76,86] & 100 [97,100] \\
+Hopkins (Wright) & 5.0 & 5.0 & & & & 2 [1,3] & 0 [0,2] & 13 [8,21] \\
+Dip-dist & 5.0 & 5.0 & & & & 4 [3,6] & 10 [7,14] & 76 [67,83] \\
+\bottomrule
+\end{tabular}
+\end{table}

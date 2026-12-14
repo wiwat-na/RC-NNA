@@ -31,6 +31,9 @@ with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
     for f in files:
         z.write(os.path.join(TOP, f), f"RC-NNA_v{VER}/{f}")
     z.writestr(f"RC-NNA_v{VER}/SHA256SUMS_files.txt", "\n".join(lines) + "\n")
-with open(os.path.join(OUT, "SHA256SUMS.txt"), "w") as fh:
-    fh.write(f"{sha(zpath)}  {os.path.basename(zpath)}\n")
+# keep the hashes of earlier archives; replace only the line of this version (revision 4)
+_sp = os.path.join(OUT, "SHA256SUMS.txt")
+_old = [l for l in open(_sp).read().splitlines() if l.strip() and not l.endswith("  " + os.path.basename(zpath))] if os.path.exists(_sp) else []
+with open(_sp, "w") as fh:
+    fh.write("\n".join(_old + [f"{sha(zpath)}  {os.path.basename(zpath)}"]) + "\n")
 print(zpath, len(files), "files", os.path.getsize(zpath) // 1024, "KB")

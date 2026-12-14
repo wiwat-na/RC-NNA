@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\small
+\caption{Ablations: mean regret on structured data and rate of $K=1$ reports on structured data (synthetic: 245 data sets; benchmark: 49 labelled data sets).}
+\label{tab:ablation}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Regret} & \multicolumn{2}{c}{$K=1$ report rate} \\
+Variant & Synthetic & Benchmark & Synthetic & Benchmark \\
+\midrule
+RC-NNA (proposed) & 0.025 & 0.311 & 0.000 & 0.102 \\
+Combined rule, no $K=1$ test & 0.025 & 0.261 & 0.000 & 0.000 \\
+$\Gamma$ only & 0.082 & 0.252 & 0.000 & 0.000 \\
+$\bar\kappa$ only (multiscale) & 0.249 & 0.409 & 0.000 & 0.000 \\
+$\kappa_{10}$ only & 0.251 & 0.369 & 0.000 & 0.000 \\
+edge-AMI ($k=10$) & 0.227 & 0.318 & 0.000 & 0.000 \\
+Raw agreement $A$ & 0.315 & 0.474 & 0.000 & 0.000 \\
+Random-clustering calibration (A\&H) & 0.272 & 0.385 & 0.000 & 0.000 \\
+Gaussian reference & 0.069 & 0.327 & 0.045 & 0.061 \\
+ID-matched reference & 0.025 & 0.365 & 0.012 & 0.265 \\
+\bottomrule
+\end{tabular}
+\end{table}

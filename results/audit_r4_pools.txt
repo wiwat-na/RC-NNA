@@ -1,0 +1,8 @@
+pools checked: 4409  (errors: 0)
+[bench] n=49 decision(prod)==decision(reference impl): 49/49; same finite pattern: 49; same selection on every member: 49; max|T_prod-T_ref|=3.33e-16; max|Gamma diff|=4.16e-16; full-pool permutation equivariant: 49/49; reference reorder invariant: 49/49; pools with failed runs: 0, with K<2 runs: 49, with T=-inf members: 0, with tied T: 0, with tied max Gamma on X: 0
+[calib] n=4080 decision(prod)==decision(reference impl): 4080/4080; same finite pattern: 4080; same selection on every member: 4080; max|T_prod-T_ref|=2.22e-16; max|Gamma diff|=2.22e-16; full-pool permutation equivariant: 4080/4080; reference reorder invariant: 4080/4080; pools with failed runs: 0, with K<2 runs: 4080, with T=-inf members: 0, with tied T: 11, with tied max Gamma on X: 0
+[test] n=280 decision(prod)==decision(reference impl): 280/280; same finite pattern: 280; same selection on every member: 280; max|T_prod-T_ref|=3.89e-16; max|Gamma diff|=4.44e-16; full-pool permutation equivariant: 280/280; reference reorder invariant: 280/280; pools with failed runs: 0, with K<2 runs: 280, with T=-inf members: 0, with tied T: 0, with tied max Gamma on X: 10
+[test] K=1 decisions in stored selections: 33; in audit: 33; datasets: 280
+[bench] K=1 decisions in stored selections: 5; in audit: 5; datasets: 49
+[calib] stored vs audit: reject 4080/4080 equal; p 4080/4080 equal
+[calib] non-density reference runs with kappa == 0 at all scales (one cluster returned, stored as K = requested): 0 runs in 0 pools; decisions changed by treating them as K=1: 0; p changed: 0

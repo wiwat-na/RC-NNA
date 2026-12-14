@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Reference-null decisions on null data ($n=600$, $\alpha=0.05$, $R=50$). $p\le\alpha$: number of data sets whose rank $p$-value was at most $\alpha$; with $R=50$ and no ties this event has probability $2/51\approx3.9\%$ under exchangeability. Reported: number with $p\le\alpha$ \emph{and} $T_0>0$, i.e.\ structure reported; rate in \% with Wilson 95\% interval. Fitted: frozen procedure with the uniform principal-component box fitted to the data; for the Gaussian and $t_3$ families this reference model is misspecified, so the fitted columns report empirical rejection rates, not type I error rates. Known: references drawn from the true generating distribution and preprocessed like the data, so the pool is exchangeable and Theorem~\ref{thm:mc} applies. Last column: rate at which the Gap statistic, with the same fitted references, chose more than one cluster.}
+\label{tab:calib}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+& \multicolumn{3}{c}{Fitted reference} & \multicolumn{3}{c}{Known reference} & Gap \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Null family & $p\le\alpha$ & Reported & Rate [95\% CI] & $p\le\alpha$ & Reported & Rate [95\% CI] & (\%) \\
+\midrule
+Uniform 2-D & 23 & 23/500 & 4.6 [3.1, 6.8] & 5 & 5/100 & 5.0 [2.2, 11.2] & 41.0 \\
+Uniform 5-D & 4 & 4/500 & 0.8 [0.3, 2.0] & 3 & 3/100 & 3.0 [1.0, 8.5] & 70.4 \\
+Gaussian 2-D & 0 & 0/500 & 0.0 [0.0, 0.8] & 4 & 4/100 & 4.0 [1.6, 9.8] & 85.4 \\
+Anisotropic Gaussian 10-D & 26 & 26/500 & 5.2 [3.6, 7.5] & 5 & 5/100 & 5.0 [2.2, 11.2] & 63.0 \\
+Student-$t_3$ 2-D & 1 & 1/500 & 0.2 [0.0, 1.1] & 4 & 4/100 & 4.0 [1.6, 9.8] & 93.4 \\
+\bottomrule
+\end{tabular}
+\end{table}

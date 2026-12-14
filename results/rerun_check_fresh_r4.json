@@ -1,0 +1,30 @@
+{
+ "seed": 20261214,
+ "python": "/tmp/fresh/RC-NNA/../venv/bin/python",
+ "main_sample": 7,
+ "main_total": 329,
+ "calib_sample": 10,
+ "calib_total": 4080,
+ "tolerance": 1e-08,
+ "mismatches": {},
+ "checked": [
+  "syn__density__0__3",
+  "syn__circles__4__5",
+  "syn__blobs__0__3",
+  "syn__unequal_blobs__0__5",
+  "syn__density__2__8",
+  "syn__unequal_blobs__0__4",
+  "syn__highdim__0__3",
+  "power__12__0006.npz",
+  "power__9__0015.npz",
+  "fitted__1__0073.npz",
+  "fitted__0__0054.npz",
+  "fitted__4__0251.npz",
+  "fitted__0__0227.npz",
+  "known__1__0061.npz",
+  "known__4__0071.npz",
+  "fitted__4__0172.npz",
+  "fitted__2__0105.npz"
+ ],
+ "n_identical": 17
+}

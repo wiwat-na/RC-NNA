@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Mean selection regret (lower is better) and mean ARI of the selected partition. Synthetic: 35 structured configurations of the test set (245 data sets, averaged over seeds); benchmark: 49 data sets. Oracle ARI: 0.999 (synthetic), 0.856 (benchmark). Regret is oracle ARI minus selected ARI per data set; regret, ARI and oracle are rounded separately from unrounded means, so they may disagree by 0.001. Differences are RC-NNA minus baseline with bootstrap 95\% CI; $p$ values are Holm-adjusted two-sided Wilcoxon tests over the twelve baselines.}
+\label{tab:main}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+& \multicolumn{3}{c}{Synthetic test} & \multicolumn{4}{c}{Benchmark} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-8}
+Method & Regret & ARI & Holm $p$ & Regret & ARI & Difference [95\% CI] & Holm $p$ \\
+\midrule
+RC-NNA (combined rule) & 0.025 & 0.974 & -- & 0.311 & 0.544 & -- & -- \\
+DuNN & 0.139 & 0.859 & $<$0.001 & 0.372 & 0.483 & $-0.061$ [$-0.171$, $+0.055$] & 0.552 \\
+DBCV & 0.168 & 0.831 & $<$0.001 & 0.385 & 0.470 & $-0.074$ [$-0.183$, $+0.035$] & 0.870 \\
+Dunn & 0.207 & 0.792 & 0.001 & 0.378 & 0.478 & $-0.066$ [$-0.194$, $+0.061$] & 0.870 \\
+WCNN & 0.253 & 0.746 & 0.018 & 0.424 & 0.431 & $-0.113$ [$-0.215$, $-0.011$] & 0.106 \\
+Silhouette & 0.277 & 0.722 & $<$0.001 & 0.397 & 0.459 & $-0.086$ [$-0.209$, $+0.037$] & 0.870 \\
+CVNN & 0.302 & 0.697 & $<$0.001 & 0.495 & 0.361 & $-0.184$ [$-0.289$, $-0.077$] & 0.003 \\
+Davies--Bouldin & 0.326 & 0.673 & $<$0.001 & 0.502 & 0.354 & $-0.191$ [$-0.300$, $-0.079$] & 0.038 \\
+DSI & 0.352 & 0.647 & $<$0.001 & 0.508 & 0.347 & $-0.197$ [$-0.307$, $-0.083$] & 0.051 \\
+Gap statistic & 0.371 & 0.628 & $<$0.001 & 0.386 & 0.470 & $-0.075$ [$-0.187$, $+0.037$] & 0.870 \\
+Calinski--Harabasz & 0.423 & 0.576 & $<$0.001 & 0.462 & 0.393 & $-0.151$ [$-0.281$, $-0.020$] & 0.353 \\
+S\_Dbw & 0.545 & 0.454 & $<$0.001 & 0.540 & 0.315 & $-0.229$ [$-0.333$, $-0.122$] & 0.001 \\
+kNN modularity & 0.639 & 0.360 & $<$0.001 & 0.482 & 0.373 & $-0.171$ [$-0.298$, $-0.045$] & 0.334 \\
+\bottomrule
+\end{tabular}
+\end{table}

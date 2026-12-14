@@ -1,0 +1,12 @@
+Fresh-environment check from the public repository (round 4, A02), 2026-12-14
+- git clone https://github.com/wiwat-na/RC-NNA.git without credentials: 126 files (commit 311f022). No tags or releases yet.
+- python3.13 -m venv; pip install -r requirements.txt (numpy 2.5.3, scikit-learn 1.10.0, genieclust 1.3.0, hdbscan 0.8.44 ...)
+- python data/download_benchmark.py: 49 data sets, 98 of 98 files verified (SHA-256)
+- python -m pytest tests -q: 22 passed (repository version); 78 passed with the round-4 tests added
+- python experiments/rerun_check.py 4 0.02 0.0025 rerun_check_fresh_r4.json 20261214
+  (raw results of the authors linked as results/raw for comparison only):
+  17 of 17 identical (7 synthetic test data sets, 10 calibration/power data sets), tolerance 1e-8
+- additional benchmark re-runs from the downloaded files: sipu/flame, fcps/hepta: identical
+- manuscript/make_tables.py run inside the repository layout (derived results only):
+  all 10 tab_*.tex files and numbers.tex byte-identical to the manuscript sources of revision 4
+- experiments/audit_r4.py pools / tables: see audit_r4_pools.txt, audit_r4_tables.txt

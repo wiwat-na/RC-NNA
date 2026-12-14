@@ -1,0 +1,36 @@
+TABLE 4 (from raw; regret, ARI, diff [CI], Holm p)
+NC_combined          syn 0.025 0.974 (oracle 0.999; oracle-ARI=0.0250) | bench 0.311 0.544 (oracle 0.856; oracle-ARI=0.3112)
+dunn_nn              syn 0.139 0.859 p=0.000 | bench 0.372 0.483 -0.061 [-0.171, +0.055] p=0.552
+dbcv                 syn 0.168 0.831 p=0.000 | bench 0.385 0.470 -0.074 [-0.183, +0.035] p=0.870
+dunn                 syn 0.207 0.792 p=0.001 | bench 0.378 0.478 -0.066 [-0.194, +0.061] p=0.870
+wcnn                 syn 0.253 0.746 p=0.018 | bench 0.424 0.431 -0.113 [-0.215, -0.011] p=0.106
+silhouette           syn 0.277 0.722 p=0.000 | bench 0.397 0.459 -0.086 [-0.209, +0.037] p=0.870
+cvnn                 syn 0.302 0.697 p=0.000 | bench 0.495 0.361 -0.184 [-0.289, -0.077] p=0.003
+davies_bouldin       syn 0.326 0.673 p=0.000 | bench 0.502 0.354 -0.191 [-0.300, -0.079] p=0.038
+dsi                  syn 0.352 0.647 p=0.000 | bench 0.508 0.347 -0.197 [-0.307, -0.083] p=0.051
+gap_statistic        syn 0.371 0.628 p=0.000 | bench 0.386 0.470 -0.075 [-0.187, +0.037] p=0.870
+calinski_harabasz    syn 0.423 0.576 p=0.000 | bench 0.462 0.393 -0.151 [-0.281, -0.020] p=0.353
+s_dbw                syn 0.545 0.454 p=0.000 | bench 0.540 0.315 -0.229 [-0.333, -0.122] p=0.001
+modularity           syn 0.639 0.360 p=0.000 | bench 0.482 0.373 -0.171 [-0.298, -0.045] p=0.334
+TABLE 7 (from raw): family: fitted p<=a, reported/n, rate [CI] | known p<=a, reported/n, rate [CI] | gap %
+uniform2       23 23/500 4.6 [3.1, 6.8] | 5 5/100 5.0 [2.2, 11.2] | 41.0
+uniform5       4 4/500 0.8 [0.3, 2.0] | 3 3/100 3.0 [1.0, 8.5] | 70.4
+gauss2         0 0/500 0.0 [0.0, 0.8] | 4 4/100 4.0 [1.6, 9.8] | 85.4
+aniso_gauss10  26 26/500 5.2 [3.6, 7.5] | 5 5/100 5.0 [2.2, 11.2] | 63.0
+t3_2           1 1/500 0.2 [0.0, 1.1] | 4 4/100 4.0 [1.6, 9.8] | 93.4
+TABLE 3 (from raw): quantity: revision 1 | revision 2
+Synthetic regret, RC-NNA: 0.027 | 0.025
+Benchmark regret, RC-NNA: 0.307 | 0.311
+Synthetic regret, Gamma only: 0.088 | 0.082
+Benchmark regret, Gamma only: 0.242 | 0.252
+Benchmark regret, no K=1 decision: 0.257 | 0.261
+Null test sets with K=1: (33, 35) | (33, 35)
+Benchmark K=1 reports: (5, 49) | (5, 49)
+Fitted null rejection uniform2 (%): 4.6 | 4.6
+Fitted null rejection uniform5 (%): 0.8 | 0.8
+Fitted null rejection gauss2 (%): 0.0 | 0.0
+Fitted null rejection aniso_gauss10 (%): 5.2 | 5.2
+Fitted null rejection t3_2 (%): 0.2 | 0.2
+Known null rejection range (%): 3.0-5.0 | 3.0-5.0
+Mean power delta=3.5 (%): 10 | 10
+Mean power delta=5.0 (%): 90 | 89

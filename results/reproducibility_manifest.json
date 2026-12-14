@@ -1,5 +1,5 @@
 {
- "created": "2026-12-13T06:56:51.104822Z",
+ "created": "2026-12-14T03:07:33.505736Z",
  "python": "3.13.18",
  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
  "packages": {
@@ -11,7 +11,8 @@
   "hdbscan": "0.8.44"
  },
  "code": {
-  "../manuscript/make_tables.py": "f000dbec2a7019a0da91d5795a8c3b6c70b85f046f64bc96abc0371a7555204b",
+  "../manuscript/make_tables.py": "b2ddef55b48113e465de53f5966d931044b3391d146437483d8ce3a42d4eef79",
+  "experiments/audit_r4.py": "a72996817143c2ccccee2a8ec6230dfb734afb8052312b981e74943963cc0ec6",
   "experiments/baseline_noise_sensitivity.py": "ab5deea79e9f5f0c69b5327ae6cdcc8aa44eaad5d9ae9b34df86a0db2e7da592",
   "experiments/bench_k1_cases.py": "245540153b42a80c88903f9d921bb1ec9261d7f6e842cef26db08d940363be9d",
   "experiments/calib_ref_keff.py": "488cfa3722fa47db21443c079318efae60d27ce779399e43981715751e63a60c",
@@ -40,6 +41,7 @@
   "ncm/core.py": "838394418f6f2124795404e7df41a0e4549609df5024c0703173221a868ca221",
   "ncm/data.py": "9dc82be61b1eed9f3b19b5eb0800e5efc1124d5f4beccbcc5062e383a96e67d5",
   "ncm/runner.py": "79d28a8d490c05cdf2ce35f1e7cc88e212d8fdbd136ac2b770a78929dc710a69",
+  "tests/test_audit_r4.py": "8c31b900ed5dae6d38119f8fa3c0c5bb2e4b59902c1c0ec23bad637fa506e3ed",
   "tests/test_core.py": "6cb90a68580118bf3f3811df0f09e0648055079366b50166104257acb3ba9976"
  },
  "config": {
@@ -148,6 +150,9 @@
   "data/raw/wut__z2.labels0.gz": "10bdb7731c54fb28bc69cdfdf7c3568a9e35b7c627ce3b0eeb2b1065c05f4cd5"
  },
  "results": {
+  "results/audit_r4_calib_rows.csv": "1961ac2fde26586b05d715946b1bc67ba9de31dbbeb7e207346370d12b3237c1",
+  "results/audit_r4_main_rows.csv": "7012e90242638543a07f7fa9b271665764315ce84502b9d2de7f186bc11c2ae0",
+  "results/audit_r4_pools.csv": "89b8d17b2fa59fa9247d92ca1bec895a597822692c51ed7d88c8e0310ee5a427",
   "results/baseline_coverage_audit.csv": "f5f70b98b01e3589236ca17a133ad74787c1cc2b54b9d3451da3d60b10b904ea",
   "results/baseline_noise_sensitivity.csv": "3d03890d5dfc385cdee5e9ac2b68c4df0329030b621ba1f21ddfc3c04b0a7b50",
   "results/bench_k1_cases.csv": "9dcbf80eb930dd0886ed223d0d93c9db8e3c2f133a0e58711b3ae6a23f3abeaf",
@@ -170,9 +175,10 @@
   "results/matched_noise_selections.csv": "9487b282a53e8911dcfb9fac38d88951fb8b31a92a51c86389a196060068deec",
   "results/matched_noise_summary.csv": "1c1d6d93bbfc165079ed69220d5ddce546bb54becfd7febbf93d635456b8bbdc",
   "results/power_summary.csv": "c148864ec5de66cdba97e30dd22b01c22d265e3029b94b484b559ea74df38aea",
-  "results/reproducibility_manifest.json": "7591f808963d3b22587d9892e28241c83ee6b9b4d5982590245b7ce21890adcb",
+  "results/reproducibility_manifest.json": "ecd5a7f8437950f3275c95289bf9930eac7024b78e4005e5c98c642d02803f33",
   "results/rerun_check.json": "a150340e619effd0725e8f38b30be5ec92e7e0d4ac6d20cdaf410a333efcab66",
   "results/rerun_check_clean_r3.json": "ac527376a11316e2d559dbdc43e0701c752628cb4dd5ebf5325cb5a74695d6ac",
+  "results/rerun_check_fresh_r4.json": "f7a458f380d61668252fa0bacf3d9bf5e8564717f0dac844b61fc4217a822e1b",
   "results/rq3_restricted_dev.csv": "55a99f1b0f7d106cd530f5d401773fffdb0bb9c8aae2a9ff8eac9730aca2b6ec",
   "results/rq3_restricted_test.csv": "68f5b28fb9db1003b51e63215130ab4e1c94d9941e3a36a35428ac986189690c",
   "results/scalability.csv": "c5490a6d189d9d99a06722eadc9724cc91941c5dfb9fac44cff60ac55a5cdb9c",
@@ -193,7 +199,7 @@
  "environment": {
   "LICENSE": "135ed9ce901c9d229facc51bfdd8919e17c08b3dab86022d1c54fb13b64e896f",
   "LICENSE-DATA.md": "155fffb150a4af65ff8007ecefa9712b1fab7d1442786c601c2f4310bb7d1610",
-  "README.md": "7d60148b250dfd2daa12511a116ccb6a2874af27831011add97cfd171423b6de",
+  "README.md": "0303ccd698f35c0df2f8e526c53ad16b7341532c4001f3477883ebfc587fb756",
   "requirements-lock.txt": "7f83c65c6318c03902cbc51d9e8f8d50b62cebcb894b30980fc9459593376406",
   "requirements.txt": "7abc98d1f8e62729638e253aa91613f3a67e654bc49dd162b04239b8bd7d84ef",
   "results/environment_platform.txt": "43c4f5a56fdfc0d5eccb18a6a6a060ff1223df955331497f9d435e420f7eadad"

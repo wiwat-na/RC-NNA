@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering\footnotesize
+\caption{Effect of the pool correction (Section~\ref{sec:mc}): results of the previous implementation (revision 1) and of the corrected, permutation-equivariant implementation (revision 2) on the same stored runs. All other tables report revision 2.}
+\label{tab:changes}
+\begin{tabular}{lcc}
+\toprule
+Quantity & Revision 1 & Revision 2 \\
+\midrule
+Synthetic regret, RC-NNA & 0.027 & 0.025 \\
+Benchmark regret, RC-NNA & 0.307 & 0.311 \\
+Synthetic regret, $\Gamma$ only & 0.088 & 0.082 \\
+Benchmark regret, $\Gamma$ only & 0.242 & 0.252 \\
+Benchmark regret, no $K=1$ decision & 0.257 & 0.261 \\
+Null test sets with $K=1$ (of 35) & 33 & 33 \\
+Benchmark $K=1$ reports (of 49) & 5 & 5 \\
+Fitted null rejection, Uniform 2-D (\%) & 4.6 & 4.6 \\
+Fitted null rejection, Uniform 5-D (\%) & 0.8 & 0.8 \\
+Fitted null rejection, Gaussian 2-D (\%) & 0.0 & 0.0 \\
+Fitted null rejection, Anisotropic Gaussian 10-D (\%) & 5.2 & 5.2 \\
+Fitted null rejection, Student-$t_3$ 2-D (\%) & 0.2 & 0.2 \\
+Known null rejection range (\%) & 3.0--5.0 & 3.0--5.0 \\
+Mean power, $\delta=3.5$ (\%) & 10 & 10 \\
+Mean power, $\delta=5$ (\%) & 90 & 89 \\
+\bottomrule
+\end{tabular}
+\end{table}
