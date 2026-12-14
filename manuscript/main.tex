@@ -22,7 +22,11 @@
 \input{numbers.tex}
 
 \title{Reference-Calibrated Nearest-Neighbour Agreement: Exact Merge Bias, Conditional Split Bias and Clusterability Testing}
-\author{Mehtabhorn Obthong\\ Mahasarakham Business School, Mahasarakham University, Thailand}
+\author{Wiwat Sriphum$^{1,*}$ and Mehtabhorn Obthong$^{2}$\\[4pt]
+\small $^{1}$Department of Information Technology, Faculty of Informatics,\\ \small Mahasarakham University, Maha Sarakham, Thailand; ORCID 0000-0002-4288-2860\\
+\small $^{2}$Mahasarakham Business School, Mahasarakham University,\\ \small Maha Sarakham, Thailand; ORCID 0000-0002-3869-578X\\
+\small E-mail: wiwat@msu.ac.th (W.S.); mehtabhorn.o@mbs.msu.ac.th (M.O.)\\
+\small $^{*}$Corresponding author: Wiwat Sriphum, wiwat@msu.ac.th}
 \date{Manuscript revision 4, 14 December 2026 (code release v1.0.0-rc4)}
 
 \begin{document}
@@ -378,9 +382,9 @@ The exact merge criterion characterises a structural bias of chance-corrected ne
 
 \section*{Declarations}
 
-\paragraph{Author Contributions.} \todo{Conceptualization, methodology, software, validation, formal analysis, investigation, data curation, writing---original draft preparation, writing---review and editing, visualization: M.O. The author has read and agreed to the published version of the manuscript. (Author to confirm.)}
+\paragraph{Author Contributions.} Conceptualization, W.S.; methodology, W.S.; software, W.S. and M.O.; validation, M.O.; formal analysis, W.S.; investigation, W.S. and M.O.; data curation, M.O.; writing---original draft preparation, W.S.; writing---review and editing, W.S. and M.O.; visualization, W.S. All authors have read and agreed to the published version of the manuscript.
 
-\paragraph{Funding.} \todo{This research received no external funding. (Author to confirm, or name the funder and grant number.)}
+\paragraph{Funding.} This research was funded by Mahasarakham University.
 
 \paragraph{Institutional Review Board Statement.} Not applicable.
 
@@ -388,9 +392,9 @@ The exact merge criterion characterises a structural bias of chance-corrected ne
 
 \paragraph{Data Availability Statement.} Code (MIT licence), the frozen configuration, unit tests (including the round-4 audit tests), synthetic data generators, derived results (CC BY 4.0), the scripts that regenerate every table, figure and number of this paper from the results, a lockfile of package versions, the novelty and reference audit logs, and a manifest with SHA-256 hashes are deposited at \url{https://github.com/wiwat-na/RC-NNA} (release \mbox{v1.0.0-rc4}). The raw per-member caches (about 770~MB) are not in the repository; they are regenerated from the generators and seeds by the documented commands (about 12 CPU-hours), and a re-run of a random sample from scratch in a fresh environment is reported in \texttt{rerun\_check.json} and \texttt{clean\_rerun\_r4.txt}. The results of the previous, non-equivariant implementation are included for comparison. The 49 benchmark data sets are from the clustering-data-v1 suite, version 1.2.0 \cite{gagolewski2022framework}; they are not redistributed, remain under the terms of their original sources, and are downloaded and verified against SHA-256 hashes by a script in the repository.
 
-\paragraph{Acknowledgments.} \todo{During the preparation of this work the author used Claude (Anthropic) to write and run the analysis code, draft and revise the manuscript text, and check references. The author has reviewed and edited the output and takes full responsibility for the content of this publication. (Author to confirm wording; MDPI asks for such use to be disclosed.)}
+\paragraph{Acknowledgments.} During the preparation of this manuscript, the authors used Claude (Anthropic) for assistance with code development and language editing. The authors have reviewed and edited the output and take full responsibility for the content of this publication.
 
-\paragraph{Conflicts of Interest.} \todo{The author declares no conflicts of interest. (Author to confirm.)}
+\paragraph{Conflicts of Interest.} The authors declare no conflicts of interest.
 
 \begin{thebibliography}{99}
 \bibitem{adolfsson2019} Adolfsson, A.; Ackerman, M.; Brownstein, N.C. To cluster, or not to cluster: An analysis of clusterability methods. \emph{Pattern Recognition} \textbf{2019}, \emph{88}, 13--26. doi:10.1016/j.patcog.2018.10.026

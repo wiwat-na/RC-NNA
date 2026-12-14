@@ -1,5 +1,5 @@
 {
- "created": "2026-12-14T03:07:33.505736Z",
+ "created": "2026-12-14T04:08:55.481884Z",
  "python": "3.13.18",
  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
  "packages": {
@@ -175,7 +175,7 @@
   "results/matched_noise_selections.csv": "9487b282a53e8911dcfb9fac38d88951fb8b31a92a51c86389a196060068deec",
   "results/matched_noise_summary.csv": "1c1d6d93bbfc165079ed69220d5ddce546bb54becfd7febbf93d635456b8bbdc",
   "results/power_summary.csv": "c148864ec5de66cdba97e30dd22b01c22d265e3029b94b484b559ea74df38aea",
-  "results/reproducibility_manifest.json": "ecd5a7f8437950f3275c95289bf9930eac7024b78e4005e5c98c642d02803f33",
+  "results/reproducibility_manifest.json": "3c82d119807fe7f314c3c6118e87c61d920acf9036666d1432fd3bfb6fefe198",
   "results/rerun_check.json": "a150340e619effd0725e8f38b30be5ec92e7e0d4ac6d20cdaf410a333efcab66",
   "results/rerun_check_clean_r3.json": "ac527376a11316e2d559dbdc43e0701c752628cb4dd5ebf5325cb5a74695d6ac",
   "results/rerun_check_fresh_r4.json": "f7a458f380d61668252fa0bacf3d9bf5e8564717f0dac844b61fc4217a822e1b",
@@ -197,8 +197,8 @@
   "results/theory_scaling.json": "b7c07895a47120adb60efa75b9b49c9bd6e7009ebd754d7be3075d16cf5bbb7f"
  },
  "environment": {
-  "LICENSE": "135ed9ce901c9d229facc51bfdd8919e17c08b3dab86022d1c54fb13b64e896f",
-  "LICENSE-DATA.md": "155fffb150a4af65ff8007ecefa9712b1fab7d1442786c601c2f4310bb7d1610",
+  "LICENSE": "0e785c0865a2a68645431dbc8d8d1ef8bf0bc364d3b197c85f1e255ca79f9946",
+  "LICENSE-DATA.md": "3d46505bcb10f8f55f7f94acb362fcf9001e92f210fec2fcf20a8db2a4a59f68",
   "README.md": "0303ccd698f35c0df2f8e526c53ad16b7341532c4001f3477883ebfc587fb756",
   "requirements-lock.txt": "7f83c65c6318c03902cbc51d9e8f8d50b62cebcb894b30980fc9459593376406",
   "requirements.txt": "7abc98d1f8e62729638e253aa91613f3a67e654bc49dd162b04239b8bd7d84ef",
